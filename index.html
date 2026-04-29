@@ -1,0 +1,239 @@
+<html>
+<head>
+<title>birthday.html</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #d5b778;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bababa;}
+.s3 { color: #6aab73;}
+.s4 { color: #7a7e85;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+birthday.html</font>
+</center></td></tr></table>
+<pre><span class="s0">&lt;!DOCTYPE </span><span class="s2">html</span><span class="s0">&gt;</span>
+<span class="s0">&lt;html </span><span class="s2">lang</span><span class="s3">=&quot;zh&quot;</span><span class="s0">&gt;</span>
+<span class="s0">&lt;head&gt;</span>
+    <span class="s0">&lt;meta </span><span class="s2">charset</span><span class="s3">=&quot;UTF-8&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;meta </span><span class="s2">name</span><span class="s3">=&quot;viewport&quot; </span><span class="s2">content</span><span class="s3">=&quot;width=device-width, initial-scale=1.0&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;title&gt;</span><span class="s1">生日快乐</span><span class="s0">&lt;/title&gt;</span>
+
+    <span class="s0">&lt;style&gt;</span>
+        <span class="s1">body {</span>
+            <span class="s1">margin: 0;</span>
+            <span class="s1">font-family: -apple-system, BlinkMacSystemFont, sans-serif;</span>
+            <span class="s1">background: linear-gradient(to bottom, #fdfbfb, #ebedee);</span>
+            <span class="s1">display: flex;</span>
+            <span class="s1">justify-content: center;</span>
+            <span class="s1">align-items: center;</span>
+            <span class="s1">height: 100vh;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.page {</span>
+            <span class="s1">display: none;</span>
+            <span class="s1">width: 90%;</span>
+            <span class="s1">max-width: 400px;</span>
+            <span class="s1">text-align: center;</span>
+            <span class="s1">animation: fadeIn 0.6s ease;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.active {</span>
+            <span class="s1">display: block;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">button {</span>
+            <span class="s1">margin-top: 20px;</span>
+            <span class="s1">padding: 10px 18px;</span>
+            <span class="s1">border: none;</span>
+            <span class="s1">border-radius: 20px;</span>
+            <span class="s1">background: #333;</span>
+            <span class="s1">color: white;</span>
+            <span class="s1">font-size: 14px;</span>
+            <span class="s1">cursor: pointer;</span>
+            <span class="s1">transition: 0.2s;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">button:active {</span>
+            <span class="s1">transform: scale(0.95);</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.chat {</span>
+            <span class="s1">text-align: left;</span>
+            <span class="s1">margin-top: 20px;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.bubble {</span>
+            <span class="s1">max-width: 70%;</span>
+            <span class="s1">padding: 10px;</span>
+            <span class="s1">margin: 6px 0;</span>
+            <span class="s1">border-radius: 12px;</span>
+            <span class="s1">opacity: 0;</span>
+            <span class="s1">animation: fadeIn 0.5s forwards;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.me {</span>
+            <span class="s1">background: #333;</span>
+            <span class="s1">color: white;</span>
+            <span class="s1">margin-left: auto;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.her {</span>
+            <span class="s1">background: #e5e5ea;</span>
+        <span class="s1">}</span>
+
+        <span class="s1">.memory-img {</span>
+            <span class="s1">width: 100%;</span>
+            <span class="s1">border-radius: 12px;</span>
+            <span class="s1">margin-top: 15px;</span>
+            <span class="s1">box-shadow: 0 4px 10px rgba(0,0,0,0.1);</span>
+        <span class="s1">}</span>
+
+        <span class="s1">@keyframes fadeIn {</span>
+            <span class="s1">from {opacity: 0;}</span>
+            <span class="s1">to {opacity: 1;}</span>
+        <span class="s1">}</span>
+    <span class="s0">&lt;/style&gt;</span>
+<span class="s0">&lt;/head&gt;</span>
+
+<span class="s0">&lt;body&gt;</span>
+
+<span class="s4">&lt;!-- 首页 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page active&quot; </span><span class="s2">id</span><span class="s3">=&quot;home&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;h3&gt;</span><span class="s1">生日快乐🎂！！你有两个选择👇</span><span class="s0">&lt;/h3&gt;</span>
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('quick')&quot;</span><span class="s0">&gt;</span><span class="s1">快速看祝福</span><span class="s0">&lt;/button&gt;</span>
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('serious1')&quot;</span><span class="s0">&gt;</span><span class="s1">认真看祝福</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 快速 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;quick&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">你居然选了这个😡</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">好吧，尊重。</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">那生日快乐🎂</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">很幸运在初中能遇到你，更幸运的是我们的情谊已经连续到高中；如果从荔园开始算，已经是第12年！</span>
+        <span class="s1">很高兴初中毕业后我们的关系更进一步，我也很珍惜这段友谊，祝我们99好吗好的。（bushi</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">不过……</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">我命令你立即点开完整版的祝福并认真看！</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('serious1')&quot;</span><span class="s0">&gt;</span><span class="s1">返回认真看</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 认真1 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;serious1&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">首先，生日快乐！</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">其实我在我们在盐田海边结束见面后的那一次有好多好多想说的想写的，但是拖延症犯了所以我啥都忘了www</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">不过，这证明了我现在所说的都是真情实感的咯！是一定想的起来的！那就开始吧</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('memory1')&quot;</span><span class="s0">&gt;</span><span class="s1">继续</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 回忆1 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;memory1&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">我觉得我们真正熟起来</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">其实是初中毕业之后</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">有一种相见恨晚的感觉www</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">虽然我们以前也一起上课</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">在班上也有交集</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">但就是那种</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">“原来我们可以这么熟”的感觉</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">不过相遇就是上上签啦</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('memory2')&quot;</span><span class="s0">&gt;</span><span class="s1">继续</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 回忆2 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;memory2&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">24年那次情归纸笔</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">不知道你还记不记得</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">反正我记得很清楚</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">你拽的那两句洋文</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">真的救了当时的我</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">那封信我一直留着</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">因为它给了我很多力量</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('memory3')&quot;</span><span class="s0">&gt;</span><span class="s1">继续</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 回忆3 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;memory3&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">其实在你跟我说</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">我初中做过什么之前</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">我对自己完全没印象</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">这几年“开智”了以后</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">才发现以前的我真的很naive哈哈</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">谢谢你让我看到</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">一个这么鲜活的我自己</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">毕竟不是很多人会告诉我</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">我在别人眼里是什么样子</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('chat1')&quot;</span><span class="s0">&gt;</span><span class="s1">继续</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 聊天1 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;chat1&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;chat&quot;</span><span class="s0">&gt;</span>
+        <span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;bubble me&quot;</span><span class="s0">&gt;</span><span class="s1">我：60''的语音</span><span class="s0">&lt;/div&gt;</span>
+        <span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;bubble her&quot;</span><span class="s0">&gt;</span><span class="s1">你：60''的语音</span><span class="s0">&lt;/div&gt;</span>
+        <span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;bubble me&quot;</span><span class="s0">&gt;</span><span class="s1">我：60''的语音</span><span class="s0">&lt;/div&gt;</span>
+        <span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;bubble her&quot;</span><span class="s0">&gt;</span><span class="s1">你：60''的语音</span><span class="s0">&lt;/div&gt;</span>
+    <span class="s0">&lt;/div&gt;</span>
+
+    <span class="s0">&lt;p&gt;</span><span class="s1">我真的极少极少发语音，更少打点话之类的。没办法，你都说了我是闷骚的人，</span>
+        <span class="s1">不过你可能是为数不多的几个能让我肆无忌惮发语音的了哈哈哈</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('final1')&quot;</span><span class="s0">&gt;</span><span class="s1">前进</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+
+<span class="s4">&lt;!-- 总结 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;final1&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">我之前真的有好多好多想讲的</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">话到嘴边真的没几句了，，，，。。。</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">但是这个心意是真的哟</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">（我想放几张照片的但是这个破网站转不出来）</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;go('final2')&quot;</span><span class="s0">&gt;</span><span class="s1">继续</span><span class="s0">&lt;/button&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s4">&lt;!-- 最终 --&gt;</span>
+<span class="s0">&lt;div </span><span class="s2">class</span><span class="s3">=&quot;page&quot; </span><span class="s2">id</span><span class="s3">=&quot;final2&quot;</span><span class="s0">&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">所以</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">生日快乐</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">希望你以后还是这么&quot;离谱&quot;</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">希望我们还能永远接住彼此莫名其妙的微信消息</span><span class="s0">&lt;/p&gt;</span>
+    <span class="s0">&lt;p&gt;</span><span class="s1">🫶</span><span class="s0">&lt;/p&gt;</span>
+
+    <span class="s0">&lt;button </span><span class="s2">onclick</span><span class="s3">=&quot;showSecret()&quot;</span><span class="s0">&gt;</span><span class="s1">点一下</span><span class="s0">&lt;/button&gt;</span>
+
+    <span class="s0">&lt;p </span><span class="s2">id</span><span class="s3">=&quot;secret&quot; </span><span class="s2">style</span><span class="s3">=&quot;display:none; margin-top:20px;&quot;</span><span class="s0">&gt;</span>
+        <span class="s1">还有一句</span><span class="s0">&lt;br&gt;</span><span class="s1">谢谢你 拜拜</span>
+    <span class="s0">&lt;/p&gt;</span>
+<span class="s0">&lt;/div&gt;</span>
+
+<span class="s0">&lt;script&gt;</span>
+    <span class="s1">function go(id){</span>
+        <span class="s1">document.querySelectorAll('.page').forEach(p =&gt; p.classList.remove('active'));</span>
+        <span class="s1">document.getElementById(id).classList.add('active');</span>
+    <span class="s1">}</span>
+
+    <span class="s1">function showSecret(){</span>
+        <span class="s1">document.getElementById(&quot;secret&quot;).style.display = &quot;block&quot;;</span>
+    <span class="s1">}</span>
+<span class="s0">&lt;/script&gt;</span>
+
+<span class="s0">&lt;/body&gt;</span>
+<span class="s0">&lt;/html&gt;</span></pre>
+</body>
+</html>
